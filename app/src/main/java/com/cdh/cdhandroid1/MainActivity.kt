@@ -67,6 +67,6 @@ fun GreetingText(message: String, from: String, modifier: Modifier = Modifier) {
 fun BirthdayCardPreview() {
     HappyBirthdayTheme {
         GreetingText(message = "Happy Birthday Sam!", from = "From Emma")
-    }*/
+    }
 }
-
+*/
