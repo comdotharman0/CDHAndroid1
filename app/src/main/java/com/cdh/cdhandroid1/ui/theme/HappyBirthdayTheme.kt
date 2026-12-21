@@ -1,7 +1,13 @@
 package com.cdh.cdhandroid1.ui.theme
+
+import androidx.compose.material3.MaterialTheme
 import androidx.compose.runtime.Composable
 
 @Composable
-public fun HappyBirthdayTheme(action:()->Unit){
-  action()
+fun HappyBirthdayTheme(
+    content: @Composable () -> Unit
+) {
+    MaterialTheme(
+        content = content
+    )
 }
