@@ -72,7 +72,9 @@ Box(modifier=modifier){
 val image = painterResource(R.drawable.thor)
 Image(
             painter= image,
-            contentDescription = null
+            contentDescription = null,
+    contentScale = ContentScale.Crop,
+            alpha = 0.5F
             )
 GreetingText(message = message,
             from = from,
