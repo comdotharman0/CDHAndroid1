@@ -64,7 +64,7 @@ fun GreetingText(message: String, from: String, modifier: Modifier = Modifier) {
                 .align(alignment = Alignment.End)
         )
         Image(
-            painter= image
+            painter= image,
             contentDescription = null
             )
     }
