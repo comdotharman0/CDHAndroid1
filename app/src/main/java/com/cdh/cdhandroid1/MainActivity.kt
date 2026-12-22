@@ -4,7 +4,7 @@ import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.compose.foundation.layout.Arrangement
-import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.MaterialTheme
@@ -31,7 +31,7 @@ class MainActivity : ComponentActivity() {
                     modifier = Modifier.fillMaxSize(),
                     color = MaterialTheme.colorScheme.background
                 ) {
-                    GreetingText(
+                    ThorTheme(
                         message = "Happy Birthday CDH",
                         from = "From CDH",
                         modifier = Modifier.padding(8.dp)
@@ -44,8 +44,7 @@ class MainActivity : ComponentActivity() {
 
 @Composable
 fun GreetingText(message: String, from: String, modifier: Modifier = Modifier) {
-    val image = painterResource(R.drawable.thor)
-    
+        
     Column(
         verticalArrangement = Arrangement.Center,
         modifier = modifier
@@ -63,13 +62,26 @@ fun GreetingText(message: String, from: String, modifier: Modifier = Modifier) {
                 .padding(16.dp)
                 .align(alignment = Alignment.End)
         )
-        Image(
+        
+    }
+    
+}
+@Composable
+fun ThorTheme(message: String, from: String,modifier:Modifier= Modifier){
+Box(modifier=modifier){
+val image = painterResource(R.drawable.thor)
+Image(
             painter= image,
             contentDescription = null
             )
-    }
+GreetingText(message = message,
+            from = from,
+            modifier = Modifier
+                .fillMaxSize()
+                .padding(8.dp)
+                )
 }
-
+}
 /*
 @Preview(showBackground = true)
 @Composable
