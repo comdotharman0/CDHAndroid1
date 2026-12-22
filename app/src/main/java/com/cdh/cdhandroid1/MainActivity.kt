@@ -17,6 +17,8 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import androidx.compose.ui.res.painterResource
+import androidx.compose.foundation.Image
 import com.cdh.cdhandroid1.ui.theme.HappyBirthdayTheme
 
 class MainActivity : ComponentActivity() {
@@ -42,6 +44,8 @@ class MainActivity : ComponentActivity() {
 
 @Composable
 fun GreetingText(message: String, from: String, modifier: Modifier = Modifier) {
+    val image = painterResource(R.drawable.thor)
+    
     Column(
         verticalArrangement = Arrangement.Center,
         modifier = modifier
@@ -59,8 +63,13 @@ fun GreetingText(message: String, from: String, modifier: Modifier = Modifier) {
                 .padding(16.dp)
                 .align(alignment = Alignment.End)
         )
+        Image(
+            painter= image
+            contentDescription = null
+            )
     }
 }
+
 /*
 @Preview(showBackground = true)
 @Composable
