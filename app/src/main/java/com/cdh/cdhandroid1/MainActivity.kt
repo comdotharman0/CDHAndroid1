@@ -68,10 +68,10 @@ fun GreetingText(message: String, from: String, modifier: Modifier = Modifier) {
 }
 @Composable
 fun ThorTheme(message: String, from: String,modifier:Modifier= Modifier){
-Box(modifier=modifier){
-val image = painterResource(R.drawable.thor)
+Box(modifier){
+
 Image(
-            painter= image,
+            painter= painterResource(R.drawable.thor),
             contentDescription = null,
     contentScale = ContentScale.Crop,
             alpha = 0.5F
